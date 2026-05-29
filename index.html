@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLICK MARKET</title>
+    <link rel="stylesheet" href="decoration.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class=" animacion">
+        <h3 class="animacion2">BIENVENIDO A:</h3>
+        <img class="animacion1" src="imagenes/1778980330845-removebg-preview (1).png" width="200">
+
+    </div>
+<nav class="navbar">
+    <div class="LOGO">
+        <img src="imagenes/1778980330845-removebg-preview (1).png" width="100" class="logo">
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <ul class="menu" id="menu">
+        <li><a href="index.html">INICIO</a> </li>
+        <li><a href="PRODUCTOS.html">PRODUCTOS</a></li>
+        <li><a href="REPUESTOS.html">REPUESTOS</a></li>
+        <li><a  href="mailto:adrianimport227@gmail.com">SERVICIOS</a></li>
+    </ul>
+</nav>
+    <h1 class="bi">BIENVENIDO</h1>
+    <section class="bienvenida">
+        <p>Bienvenido a CLICK MARKET esta es una empresa de ELECTRODOMESTICOS o REPUESTOS DE LICUADORA esta empresa esta hecho para satisfacer al cliente</p>
+        <img class="licu" src="imagenes/1778980330845-removebg-preview (1).png" width="300"/>
+    </section>
+        <h1 class="pru">PRODUCTOS</h1>
+    <section class="productos">
+        <div class="oster antiguo">
+        <img src="imagenes/mmmn.jpeg" width="100">
+        <h3 class="name" >licuadora oster</h3>
+        <h4 class="precio">precio: 700bs</h4>
+        <button onclick="abrir('licuadora oster 4172', '700bs', 'imagenes/mmmn.jpeg')" class="comprar1">comprar</button>
+        </div>
+        <div class="oster">
+        <img src="imagenes/OIP.webp" width="100">
+        <h3 class="name" >licuadora oster</h3>
+        <h4 class="precio">precio: 400bs</h4>
+        <button onclick="abrir('licuadora oster', '400bs', 'imagenes/OIP.webp')" class="comprar1">comprar</button>
+        </div>
+        <div class="morley">
+        <img class="r" src="imagenes/bmmm.webp" width="100">
+        <h3 class="name">licuadora morley</h3>
+        <h4 class="precio">precio: 450bs</h4>
+        <button onclick="abrir('licuadora morley', '450bs', 'imagenes/bmmm.webp')" class="comprar1">comprar</button>
+        </div>
+        <div class="philips">
+        <img class="e" src="imagenes/mmnmn.jpeg" width="100">
+        <h3 class="name">licuadora philips</h3>
+        <h4 class="precio">precio: 550bs</h4>
+        <button onclick="abrir('licuadora philips', '550bs', 'imagenes/mmnmn.jpeg')" class="comprar1">comprar</button>
+        </div>
+        <div class="hamilton">
+        <img class="d" src="imagenes/vmmm.webp" width="100">
+        <h3 class="name">licuadora hamilton</h3>
+        <h4 class="precio">precio: 600bs</h4>
+        <button onclick="abrir('licuadora hamilton', '600bs', 'imagenes/vmmm.webp')" class="comprar1">comprar</button>
+        </div>
+        <div class="premier">
+        <img class="u" src="imagenes/mkmkmkm.webp" width="80">
+        <h3 class="name">licuadora premier</h3>
+        <h4 class="precio">precio: 500bs</h4>
+        <button onclick="abrir('licuadora premier', '500bs', 'imagenes/mkmkmkm.webp')" class="comprar1">comprar</button>
+        </div>                           
+    </section>
+        <h1 class="rep">REPUESTOS</h1>
+    <div class="repuestos">
+        <div>
+        <img src="imagenes/public.avif" width="100">
+        <p>repuesto de oster</p>
+        <p>precio: 100bs</p>
+        <button onclick="abrir('repuesto de oster', '100bs', 'imagenes/public.avif')" class="comprar2">comprar</button>
+        </div>
+        <div class="rmorley">
+        <img src="imagenes/aaannanananan.jpeg" width="100">
+        <p>repuesto de morley</p>
+        <p>precio: 150bs</p>
+        <button onclick="abrir('repuesto de morley', '150bs', 'imagenes/aaannanananan.jpeg')" class="comprar2">comprar</button>
+        </div>
+        <div class="rphilips">
+        <img src="imagenes/aamam.jpeg" width="100">
+        <p>jarra oster</p>
+        <p>precio: 200bs</p>
+        <button onclick="abrir('jarra oster', '200bs', 'imagenes/aamam.jpeg')" class="comprar2">comprar</button>
+        </div>
+        <div class="rhamilton">
+        <img src="imagenes/aves.jpeg" width="100">
+        <p>cuchila oster</p>
+        <p>precio: 250bs</p>
+        <button onclick="abrir('cuchila oster', '250bs', 'imagenes/aves.jpeg')" class="comprar2">comprar</button>
+        </div>
+        <div class="rpremier">
+        <img src="imagenes/gggggg.jpeg" width="100">
+        <p>repuesto de premier</p>
+        <p>precio: 300bs</p>
+        <button onclick="abrir('repuesto de premier', '300bs', 'imagenes/gggggg.jpeg')" class="comprar2">comprar</button>
+        </div>
+    </div>
+    
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span onclick="cerrar()" class="close">&times;</span>
+
+            <h2 id="nombre"></h2>
+
+            <img id="imagen" width="200">
+
+            <p id="precio"></p>
+
+            <button class="btn qr" onclick="pagoQR()">PAGO QR</button>
+        </div>
+    </div>    
+        <div class="popup" id="popupQR">
+        <div class="popup-content">
+            <span onclick="cerrarQr()" class="close">&times;</span>
+
+            <h2>ESCANEA EL QR</h2>
+
+            <img src="imagenes/qr_1780006576954.png" width="200">
+
+            <p>Escanea el código QR para realizar el pago y enviar el comprobante</p>
+
+            <input type="file" id="comprobante" accept="image/*" class="comprobante">
+
+            <button class="enviar" onclick="enviarComprobante()">ENVIAR COMPROBANTE</button>
+        </div>
+    </div>
+        
+        
+
+    </div>
+    <section>
+        <h1 class="contactanos">CONTACTANOS</h1>
+        <footer>
+        <a class="con" href="">contactanos aqui</a>
+        <p>Copyright 2026</p>
+        </footer>
+    </section>
+    <h1 class="titulo">SOBRE NOSOTROS</h1>
+     <div class="linea">
+        <h3>Hola que tal nosotros somos una empresa de electrodomesticos
+            cualquier consulta nos avisan ya que llevamos hartos años con este negocio garantizamos cualquier pruducto
+        </h3>
+     </div>
+     <h1 class="soci">REDES SOCIALES</h1>
+     <div class="redes">
+    <img src="imagenes/tiktok.jpg" width="50" class="tik">
+     <a class="click" href="https://www.tiktok.com/@clickmarket">TIKTOK:click market</a>
+     <img src="imagenes/instagram.webp" width="50" class="inst">
+     <a class="market" href="https://www.instagram.com/clickmarket">INSTAGRAM:click market</a>
+     </div>
+</header>
+
+<script src="java.js"></script>
+
+</body>
+</html>
